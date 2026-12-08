@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.biruk.foundthis",
+      "sha256_cert_fingerprints": [
+        "76:DA:D0:AB:C2:07:BD:58:8A:AD:0E:98:A5:31:DC:24:EC:4B:2A:D4:6E:C3:8B:85:B0:87:D7:C8:92:40:18:B5",
+        "05:93:7A:58:4A:52:EE:97:44:19:F1:9F:95:71:C9:20:5B:9A:A7:A8:06:60:7B:A1:21:E8:5D:06:09:46:3B:27"
+      ]
+    }
+  }
+]
